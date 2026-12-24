@@ -108,20 +108,20 @@ Each comparison shows **Grayscale | EdiColor-Base | Original**.
 | Metric | EdiColor-Base (9.6M, T=0.28) | DDColor Tiny (55M) |
 | --- | ---: | ---: |
 | Parameters | **9.6M** | 55M |
-| ΔE76 ↓ | **13.01** | 15.57 |
-| Spots ↓ | **2.92%** | 6.16% |
-| Correct vivid color ↑ | 42.86% | 46.30% |
-| Blue correct ↑ | 44.01% | 50.00% |
+| ΔE76 ↓ | **13.12** | 15.57 |
+| Spots ↓ | **3.21%** | 6.16% |
+| Correct vivid color ↑ | 44.0% | 46.3% |
+| Blue correct ↑ | 45.3% | 50.0% |
 
-### 2,000-photo validation benchmark (`pakk-c`, T=0.38 checkpoint)
+### 2,000-photo validation benchmark (`pakk-c`, T=0.28)
 
-| Metric | EdiColor-Base (9.6M) | DDColor Tiny (55M) |
+| Metric | EdiColor-Base (9.6M, T=0.28) | DDColor Tiny (55M) |
 | --- | ---: | ---: |
-| ΔE76 ↓ | **13.31** | 14.65 |
-| Correct vivid color ↑ | **51.06%** | 50.32% |
-| Spots ↓ | **3.24%** | 4.08% |
-| Green correct ↑ | **55.96%** | 51.57% |
-| Blue correct ↑ | 50.15% | 53.21% |
+| ΔE76 ↓ | **13.55** | 14.65 |
+| Correct vivid color ↑ | **53.16%** | 50.32% |
+| Spots ↓ | **3.70%** | 4.08% |
+| Green correct ↑ | **57.17%** | 51.57% |
+| Blue correct ↑ | 52.26% | 53.21% |
 
 - **ΔE76** is mean per-pixel Euclidean error in CIE a\*/b\*.
 - **Correct vivid color** is the share of pixels with reference C\* > 40 predicted with C\* > 30 and within 30° of the reference hue.
